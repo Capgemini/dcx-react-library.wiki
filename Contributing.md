@@ -1,0 +1,1 @@
+Here you can find important considerations for contributing to the project
