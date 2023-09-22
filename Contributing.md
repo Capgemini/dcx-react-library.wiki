@@ -5,7 +5,7 @@ Here you can find important considerations for contributing to the project
 
 ## 1 - Design system
 
-### 1.1 - Naming pattern
+### 1.1 - Naming pattern
 
 Follow the naming pattern:
 ```text
